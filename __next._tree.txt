@@ -1,0 +1,2 @@
+:HL["/alt-salon/_next/static/chunks/18d15804c4bc5413.css","style"]
+0:{"buildId":"pRFHcvaBqTVIIX8rcR4Rr","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
